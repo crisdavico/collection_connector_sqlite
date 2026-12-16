@@ -112,7 +112,13 @@ class CollectionConnectorSqlite(models.Model):
 
     @api.private
     def _sqlite_misconfigured(self):
-        raise UserError(_("The collection connector is not configured."))
+        raise UserError(
+            _(
+                "The collection connector is not set up yet.\n\n"
+                "Choose its type and complete its connection data in the "
+                "collection settings."
+            )
+        )
 
     @api.private
     def _sqlite_safe_path(self):
