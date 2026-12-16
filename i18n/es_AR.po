@@ -54,8 +54,14 @@ msgstr "Nombre del archivo SQLite"
 #. module: collection_connector_sqlite
 #. odoo-python
 #: code:addons/collection_connector_sqlite/models/collection_connector.py:0
-msgid "The collection connector is not configured."
-msgstr "El conector de cobranzas no está configurado."
+msgid ""
+"The collection connector is not set up yet.\n"
+"\n"
+"Choose its type and complete its connection data in the collection settings."
+msgstr ""
+"El conector de cobranzas todavía no está configurado.\n"
+"\n"
+"Elija su tipo y complete los datos de conexión en la configuración de Cobranzas."
 
 #. module: collection_connector_sqlite
 #: model:ir.model.fields,field_description:collection_connector_sqlite.field_collection_connector__type
